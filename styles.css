@@ -1,0 +1,68 @@
+* {
+    margin: 1px;
+    padding: 15px;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+/* Table styles */
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+caption {
+    Border: 2px solid black;
+    background-color: yellowgreen;
+}
+
+/* Header styles */
+thead {
+    padding: 15px;
+}
+
+th {
+    background-color: yellowgreen;
+    font-weight: bold;
+    border: 1px solid black;
+}
+
+/* Body styles */
+
+
+td {
+    border: 1px solid black;
+}
+.stock-status {
+    font-weight: bold;
+}
+.in-stock {
+    color: green;
+}
+.low-stock {
+    color: orange;
+}
+.out-of-stock {
+    color: orangered;
+}
+
+/* Zebra stripes - alternating row colors */
+tr:nth-child(odd) {
+    background-color: darkslategray;
+}
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: cornflowerblue;
+    cursor: pointer;
+}
